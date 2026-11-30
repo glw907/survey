@@ -14,4 +14,5 @@ if [ -n "$findings" ]; then
   echo "$findings" >&2
   exit 1
 fi
+if command -v check-backlog >/dev/null; then check-backlog; else echo 'check-backlog: not on PATH, skipped'; fi
 echo "gate: ok"
