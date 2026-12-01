@@ -4,6 +4,14 @@ All notable changes to Survey are recorded here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-01
+
+### Changed
+
+- `writing-voice.md` names the coined figure as a tell: a metaphor or a made-up label where the thing's plain name belongs.
+- `writing-voice.md` names the number as actor as a tell: a pull request or issue number as the subject of a sentence, or a status line in its writer's shorthand.
+- `editor.md` asks for a plain noun in an interface heading, menu item, or short description, and keeps second person for instructions.
+
 ## [2.0.0] - 2026-11-21
 
 ### Changed
