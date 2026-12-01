@@ -47,6 +47,9 @@ Avoid these structural habits:
   Name the function, the file, or the flag.
 - The empty "own" ("the plugin's own settings page"). Cut it unless it marks a real
   contrast, as in the role-names example below.
+- The coined figure: a metaphor or a made-up label in place of the thing's plain name
+  ("the engine room" for the build server). Name the thing the way the reader would
+  (Geoff, 2026-11-10).
 
 Marketing, slop, and filler words are tells everywhere.
 "Robust" is fine where exact.

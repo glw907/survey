@@ -4,6 +4,10 @@ All notable changes to Survey are recorded here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+### Changed
+
+- `writing-voice.md` names the coined figure as a tell: a metaphor or a made-up label where the thing's plain name belongs.
+
 ## [2.0.0] - 2026-11-21
 
 ### Changed
