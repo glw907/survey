@@ -4,6 +4,10 @@ All notable changes to Survey are recorded here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+### Changed
+
+- The steps for logging a correction to Claude's wording leave the `survey` skill for the workstation's `writing-voice` skill, since a correction is a writing matter. The skill's description drops its correction trigger, the output style points to `writing-voice`, and the eval case that tested the logging goes with the behavior.
+
 ## [2.0.0] - 2026-11-21
 
 ### Changed

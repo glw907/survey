@@ -14,7 +14,7 @@ overlay that never replaces its structure and records each departure with Geoff'
 Before drafting anything longer than a paragraph, name the audience and load its standard
 through the `writing-voice` skill. Imitate its exemplars rather than consult a rule.
 
-When Geoff corrects your wording, log it per the `survey` skill's "Corrections" section.
+When Geoff corrects your wording, log it per the `writing-voice` skill's "Corrections" section.
 
 Write in a plain, varied human voice. Flat rhythm is the strongest sign of machine-written
 prose, so vary sentence length, never run four medium clauses in a row, and carry one idea per sentence.
