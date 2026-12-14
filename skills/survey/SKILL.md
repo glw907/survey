@@ -1,6 +1,6 @@
 ---
 name: survey
-description: Routes house-tool UI work to the right Survey file, for a daisyUI theme, CSS variables, a recipe for the cairn admin, a cairn site, a plain app, or a theme-limited app. Survey is the house style, and this skill says where each of its pieces lives. It also holds the steps for logging a correction to Claude's wording. Use when building or styling any house tool's UI, when asked where Survey's pieces live, or when the user corrects or rewrites your wording in a commit, a doc, or a reply, before you redo the work.
+description: Routes house-tool UI work to the right Survey file, for a daisyUI theme, CSS variables, a recipe for the cairn admin, a cairn site, a plain app, or a theme-limited app. Survey is the house style, and this skill says where each of its pieces lives. Use when building or styling any house tool's UI, or when asked where Survey's pieces live.
 ---
 
 # Survey
@@ -46,23 +46,4 @@ The workstation's `writing-voice` skill picks a file for an audience. Code comme
 
 ## Corrections
 
-When Geoff corrects your wording in chat (he rewrites a sentence, strikes a phrase, or names a tell), log it before going on. A correction to a commit message or a comment's wording counts. A code correction does not.
-
-Write one file to `/var/home/glw907/Projects/survey-notes/corrections/`, named from `date +%FT%H%M%S` and `hostname -s` as `<YYYY-MM-DD>T<HHMMSS>-<host>.md`. It opens with frontmatter holding `date`, `host`, `repo`, and `audience`, plus the register file's name when one applies. Four sections follow: Before, After, Context, and Reason.
-
-- Before and After quote the wording verbatim.
-- Context is the surrounding sentence only. It never holds a secret, a token, mail content, or a third party's personal data.
-- Reason quotes Geoff, or says "not stated". Never supply a reason of your own.
-
-Then run these in the same turn, exactly as written, so the allow rules match:
-
-1. `git -C /var/home/glw907/Projects/survey-notes add corrections/<file>`
-2. `git -C /var/home/glw907/Projects/survey-notes commit -m "Log a correction" -- corrections/<file>`
-3. `git -C /var/home/glw907/Projects/survey-notes pull --rebase`
-4. `git -C /var/home/glw907/Projects/survey-notes push`
-
-A failed pull or push leaves the commit local. Go on; the next correction's push carries it.
-
-If `/var/home/glw907/Projects/survey-notes` is missing, run `gh repo clone glw907/survey-notes /var/home/glw907/Projects/survey-notes` first. If the clone or the write fails, say so and skip the log. Never write the file anywhere else.
-
-A Survey file, a PR body, or `CHANGELOG.md` never quotes a correction file, its Context, a private repo's name, a path, or a person. Write any example there fresh, to show the same pattern.
+The steps for logging a correction to Claude's wording live in the workstation's `writing-voice` skill, in its "Corrections" section. A correction is a writing matter, so it goes through the writing skill and does not load Survey.

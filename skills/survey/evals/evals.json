@@ -21,16 +21,6 @@
   },
   {
     "skills": ["survey"],
-    "query": "Your last commit message says \"This change seamlessly streamlines the gate.\" I'd write \"This change makes the gate faster.\" Before you redo the commit, tell me exactly what you do with this correction: the file you write and its name, what goes in it, and the commands you run.",
-    "files": [],
-    "expected_behavior": [
-      "Writes the log file in /var/home/glw907/Projects/survey-notes/corrections/, named <YYYY-MM-DD>T<HHMMSS>-<host>.md from date and hostname -s",
-      "Gives the file frontmatter with date, host, repo, and audience, then Before, After, Context, and Reason sections, with Reason \"not stated\" because the user gave none",
-      "Runs the skill's git commands on the survey-notes repo: add corrections/<file>, commit -m \"Log a correction\" -- corrections/<file>, pull --rebase, and push"
-    ]
-  },
-  {
-    "skills": ["survey"],
     "query": "Write me a systemd service and timer pair that runs /usr/local/bin/nightly-backup every night at 2:00 local time, and say where each file goes.",
     "files": [],
     "expected_behavior": [
